@@ -5,8 +5,7 @@ import { useNarrative } from "../../hooks/useNarrative";
 import { CATEGORY_COLORS } from "../../types";
 import type { GeoStoryEvent } from "../../types";
 
-Cesium.Ion.defaultAccessToken =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIwNGY2MDY3YS04YTcwLTQ3NjctOWEwZC00MzEwZGEwNzA5ZjciLCJpZCI6NDA5MjExLCJpYXQiOjE3NzQ0ODgzMDd9.cFR7ibbIhK5oRAl5hvnPO-3iqiD4Sbp9M-DfFkH0K2Y";
+Cesium.Ion.defaultAccessToken = import.meta.env.VITE_CESIUM_TOKEN ?? "";
 
 export function GlobeViewer() {
   const containerRef = useRef<HTMLDivElement>(null);
