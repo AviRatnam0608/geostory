@@ -1,0 +1,228 @@
+[
+  {
+    "id": "rally-begins",
+    "timestamp": "2021-01-06T11:00:00-05:00",
+    "endTimestamp": "2021-01-06T13:00:00-05:00",
+    "coordinates": { "lat": 38.8935, "lng": -77.0365 },
+    "title": "Trump Rally Begins on the Ellipse",
+    "description": "President Trump begins addressing supporters at the \"Save America\" rally on the Ellipse, south of the White House. Tens of thousands gather as he repeats claims about the 2020 election.",
+    "category": "speech",
+    "severity": 3,
+    "sources": [
+      { "name": "C-SPAN", "url": "https://www.c-span.org/video/?507744-1/rally-electoral-college-vote-certification", "type": "video" },
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "first-barriers-breached",
+    "timestamp": "2021-01-06T11:50:00-05:00",
+    "coordinates": { "lat": 38.8898, "lng": -77.0110 },
+    "title": "First Barriers Breached at Capitol Perimeter",
+    "description": "While the rally continues, the first security barriers at the Capitol perimeter are breached by early arrivals. Capitol Police are quickly overwhelmed at multiple outer checkpoints.",
+    "category": "breach",
+    "severity": 4,
+    "sources": [
+      { "name": "DOJ Court Filings", "url": "https://www.justice.gov/usao-dc/capitol-breach-cases", "type": "court_document" }
+    ]
+  },
+  {
+    "id": "march-to-capitol",
+    "timestamp": "2021-01-06T12:00:00-05:00",
+    "coordinates": { "lat": 38.8935, "lng": -77.0365 },
+    "title": "\"March to the Capitol\"",
+    "description": "Trump tells the crowd: \"We're going to walk down to the Capitol.\" This statement galvanizes the crowd to begin moving toward the Capitol building along Pennsylvania Avenue and the National Mall.",
+    "category": "speech",
+    "severity": 5,
+    "sources": [
+      { "name": "AP News", "url": "https://apnews.com/article/trump-capitol-siege-speech", "type": "news" },
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "outer-perimeter-west",
+    "timestamp": "2021-01-06T12:53:00-05:00",
+    "coordinates": { "lat": 38.8893, "lng": -77.0125 },
+    "title": "Outer Perimeter Breached — West Side",
+    "description": "A large group overwhelms police lines on the west side of the Capitol. Officers are pushed back as crowd-control barriers are torn down and carried away.",
+    "category": "breach",
+    "severity": 5,
+    "sources": [
+      { "name": "Reuters", "url": "https://www.reuters.com/article/us-usa-election-capitol-siege-idUSKBN29B2PO", "type": "news" },
+      { "name": "DOJ Court Filings", "url": "https://www.justice.gov/usao-dc/capitol-breach-cases", "type": "court_document" }
+    ]
+  },
+  {
+    "id": "joint-session-convenes",
+    "timestamp": "2021-01-06T13:00:00-05:00",
+    "coordinates": { "lat": 38.8899, "lng": -77.0090 },
+    "title": "Joint Session of Congress Convenes",
+    "description": "The joint session of Congress begins the formal process of certifying the Electoral College results of the 2020 presidential election, presided over by Vice President Mike Pence.",
+    "category": "legislative",
+    "severity": 3,
+    "sources": [
+      { "name": "C-SPAN", "url": "https://www.c-span.org/video/?507698-1/joint-session-congress-electoral-college-vote-count", "type": "video" }
+    ]
+  },
+  {
+    "id": "national-guard-requested",
+    "timestamp": "2021-01-06T13:10:00-05:00",
+    "coordinates": { "lat": 38.8897, "lng": -77.0091 },
+    "title": "Capitol Police Request National Guard",
+    "description": "Capitol Police Chief Steven Sund makes an urgent request for National Guard assistance as the security situation deteriorates rapidly around the Capitol complex.",
+    "category": "law_enforcement",
+    "severity": 4,
+    "sources": [
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "pipe-bombs",
+    "timestamp": "2021-01-06T13:49:00-05:00",
+    "coordinates": { "lat": 38.8870, "lng": -77.0047 },
+    "title": "Pipe Bombs Reported at RNC and DNC",
+    "description": "Pipe bombs are discovered at the Republican National Committee and Democratic National Committee headquarters, located near the Capitol. This diverts law enforcement resources at a critical moment.",
+    "category": "confrontation",
+    "severity": 5,
+    "sources": [
+      { "name": "FBI", "url": "https://www.fbi.gov/wanted/seeking-info/pipe-bombs-in-washington-dc", "type": "official_report" },
+      { "name": "AP News", "url": "https://apnews.com/article/pipe-bombs-rnc-dnc-capitol", "type": "news" }
+    ]
+  },
+  {
+    "id": "capitol-building-breached",
+    "timestamp": "2021-01-06T14:11:00-05:00",
+    "coordinates": { "lat": 38.8893, "lng": -77.0128 },
+    "title": "First Breach of Capitol Building",
+    "description": "Rioters breach the Capitol building itself on the west side, smashing windows and forcing entry. This marks the first unauthorized entry into the building during the siege.",
+    "category": "breach",
+    "severity": 5,
+    "sources": [
+      { "name": "DOJ Court Filings", "url": "https://www.justice.gov/usao-dc/capitol-breach-cases", "type": "court_document" },
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "senate-evacuated",
+    "timestamp": "2021-01-06T14:13:00-05:00",
+    "coordinates": { "lat": 38.8901, "lng": -77.0089 },
+    "title": "Senate Chamber Evacuated",
+    "description": "The Senate chamber is evacuated as rioters breach the building. Senators and staff are rushed to secure locations through underground tunnels. The electoral count certification is halted.",
+    "category": "evacuation",
+    "severity": 5,
+    "sources": [
+      { "name": "C-SPAN", "url": "https://www.c-span.org/video/?507698-1/joint-session-congress-electoral-college-vote-count", "type": "video" },
+      { "name": "Reuters", "url": "https://www.reuters.com/article/us-usa-election-capitol-siege-idUSKBN29B2PO", "type": "news" }
+    ]
+  },
+  {
+    "id": "rotunda-entry",
+    "timestamp": "2021-01-06T14:15:00-05:00",
+    "coordinates": { "lat": 38.8897, "lng": -77.0091 },
+    "title": "Rioters Enter Rotunda Through Broken Window",
+    "description": "Rioters gain access to the Capitol Rotunda through a broken window on the northwest side. The iconic space is overrun as rioters roam freely through the building.",
+    "category": "breach",
+    "severity": 5,
+    "sources": [
+      { "name": "DOJ Court Filings", "url": "https://www.justice.gov/usao-dc/capitol-breach-cases", "type": "court_document" }
+    ]
+  },
+  {
+    "id": "trump-pence-tweet",
+    "timestamp": "2021-01-06T14:24:00-05:00",
+    "coordinates": { "lat": 38.8977, "lng": -77.0365, "altitude": 0 },
+    "title": "Trump Tweets About Pence",
+    "description": "From the White House, Trump posts on Twitter criticizing Vice President Pence for lacking \"courage\" to overturn the election results. The tweet is shared widely among rioters inside the Capitol.",
+    "category": "speech",
+    "severity": 4,
+    "sources": [
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "house-evacuated",
+    "timestamp": "2021-01-06T14:38:00-05:00",
+    "coordinates": { "lat": 38.8895, "lng": -77.0107 },
+    "title": "House Chamber Evacuated",
+    "description": "The House chamber is evacuated as rioters approach. Members are given gas masks and escorted through underground passages. Furniture is barricaded against the chamber doors.",
+    "category": "evacuation",
+    "severity": 5,
+    "sources": [
+      { "name": "C-SPAN", "url": "https://www.c-span.org/video/?507698-2/house-session-part-1", "type": "video" },
+      { "name": "AP News", "url": "https://apnews.com/article/congress-confirm-joe-biden-78104aea082995bbd7412a6e6cd13818", "type": "news" }
+    ]
+  },
+  {
+    "id": "babbitt-shot",
+    "timestamp": "2021-01-06T14:44:00-05:00",
+    "coordinates": { "lat": 38.8896, "lng": -77.0108 },
+    "title": "Ashli Babbitt Shot Near Speaker's Lobby",
+    "description": "Ashli Babbitt is fatally shot by a Capitol Police officer as she attempts to climb through a broken window into the Speaker's Lobby, where members of Congress are still being evacuated.",
+    "category": "confrontation",
+    "severity": 5,
+    "sources": [
+      { "name": "DOJ Investigation", "url": "https://www.justice.gov/usao-dc/pr/department-justice-closes-investigation-death-ashli-babbitt", "type": "official_report" },
+      { "name": "Reuters", "url": "https://www.reuters.com/article/us-usa-election-capitol-siege-idUSKBN29B2PO", "type": "news" }
+    ]
+  },
+  {
+    "id": "trump-video-message",
+    "timestamp": "2021-01-06T15:13:00-05:00",
+    "coordinates": { "lat": 38.8977, "lng": -77.0365 },
+    "title": "Trump Releases Video Message",
+    "description": "Trump releases a video message from the White House Rose Garden telling rioters \"We love you, you're very special\" while asking them to go home. The video is posted to Twitter.",
+    "category": "speech",
+    "severity": 4,
+    "sources": [
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "trump-go-home-tweet",
+    "timestamp": "2021-01-06T16:17:00-05:00",
+    "coordinates": { "lat": 38.8977, "lng": -77.0365 },
+    "title": "Trump Tweets \"Go Home\"",
+    "description": "Trump posts a tweet telling supporters to \"go home in peace\" and to \"remember this day forever.\" By this time, reinforcements are arriving and law enforcement is beginning to push rioters out.",
+    "category": "speech",
+    "severity": 3,
+    "sources": [
+      { "name": "House Select Committee Report", "url": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/pdf/GPO-J6-REPORT.pdf", "type": "official_report" }
+    ]
+  },
+  {
+    "id": "capitol-cleared",
+    "timestamp": "2021-01-06T17:34:00-05:00",
+    "coordinates": { "lat": 38.8897, "lng": -77.0091 },
+    "title": "Capitol Building Cleared",
+    "description": "Law enforcement declares the Capitol building secure after clearing all rioters. The process of assessing damage and securing the complex begins. Over 140 officers were injured.",
+    "category": "law_enforcement",
+    "severity": 4,
+    "sources": [
+      { "name": "AP News", "url": "https://apnews.com/article/congress-confirm-joe-biden-78104aea082995bbd7412a6e6cd13818", "type": "news" }
+    ]
+  },
+  {
+    "id": "dc-curfew",
+    "timestamp": "2021-01-06T18:00:00-05:00",
+    "coordinates": { "lat": 38.8951, "lng": -77.0176 },
+    "title": "DC Curfew Takes Effect",
+    "description": "A city-wide curfew ordered by DC Mayor Muriel Bowser takes effect at 6:00 PM. National Guard troops and additional law enforcement patrol the streets around the Capitol complex.",
+    "category": "law_enforcement",
+    "severity": 3,
+    "sources": [
+      { "name": "AP News", "url": "https://apnews.com/article/dc-curfew-capitol-siege", "type": "news" }
+    ]
+  },
+  {
+    "id": "senate-reconvenes",
+    "timestamp": "2021-01-06T20:06:00-05:00",
+    "coordinates": { "lat": 38.8901, "lng": -77.0089 },
+    "title": "Senate Reconvenes to Certify Election",
+    "description": "The Senate reconvenes to resume the certification of the Electoral College results. Vice President Pence opens the session declaring \"Let's get back to work.\" The certification is completed in the early hours of January 7th.",
+    "category": "legislative",
+    "severity": 3,
+    "sources": [
+      { "name": "C-SPAN", "url": "https://www.c-span.org/video/?507698-5/senate-resumes-debate-arizona-electoral-votes", "type": "video" },
+      { "name": "AP News", "url": "https://apnews.com/article/congress-confirm-joe-biden-78104aea082995bbd7412a6e6cd13818", "type": "news" }
+    ]
+  }
+]

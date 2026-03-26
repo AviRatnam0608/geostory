@@ -1,0 +1,58 @@
+[
+  {
+    "id": "us-capitol",
+    "name": "United States Capitol Building",
+    "coordinates": { "lat": 38.8897, "lng": -77.0091 },
+    "type": "building",
+    "description": "The seat of the United States Congress and the focal point of the January 6th events."
+  },
+  {
+    "id": "the-ellipse",
+    "name": "The Ellipse (President's Park)",
+    "coordinates": { "lat": 38.8935, "lng": -77.0365 },
+    "type": "area",
+    "description": "Location of the 'Save America' rally where Trump addressed supporters before the march."
+  },
+  {
+    "id": "white-house",
+    "name": "The White House",
+    "coordinates": { "lat": 38.8977, "lng": -77.0365 },
+    "type": "building",
+    "description": "Where Trump was located during much of the Capitol siege."
+  },
+  {
+    "id": "rnc-hq",
+    "name": "Republican National Committee HQ",
+    "coordinates": { "lat": 38.8870, "lng": -77.0040 },
+    "type": "building",
+    "description": "Location where a pipe bomb was discovered."
+  },
+  {
+    "id": "dnc-hq",
+    "name": "Democratic National Committee HQ",
+    "coordinates": { "lat": 38.8847, "lng": -77.0047 },
+    "type": "building",
+    "description": "Location where a pipe bomb was discovered."
+  },
+  {
+    "id": "speakers-lobby",
+    "name": "Speaker's Lobby",
+    "coordinates": { "lat": 38.8896, "lng": -77.0108 },
+    "type": "room",
+    "description": "Hallway adjacent to the House chamber where Ashli Babbitt was shot."
+  },
+  {
+    "id": "senate-chamber",
+    "name": "Senate Chamber",
+    "coordinates": { "lat": 38.8901, "lng": -77.0089 },
+    "type": "room",
+    "description": "Where the joint session was being held before evacuation."
+  },
+  {
+    "id": "west-front",
+    "name": "West Front of the Capitol",
+    "coordinates": { "lat": 38.8893, "lng": -77.0128 },
+    "type": "area",
+    "description": "The primary point of breach on the Capitol building's western facade."
+  }
+]
